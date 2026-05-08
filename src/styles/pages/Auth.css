@@ -1,0 +1,150 @@
+/* 🔐 AUTHENTICATION PAGES STYLES (Login & Signup) */
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background-color: #f4f6f8; /* Light background to make card stand out */
+}
+
+.auth-page .auth-container {
+  width: 100%;
+  max-width: 450px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+}
+
+.auth-page .headings {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-page .headings h3 {
+  font-size: 24px;
+  color: #0f3966;
+  margin-bottom: 8px;
+}
+
+.auth-page .headings p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* ROLE TOGGLE (Donor/Trust) */
+.auth-page .role-toggle {
+  display: flex;
+  background-color: #f1f5f9;
+  padding: 5px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  gap: 5px;
+}
+
+.auth-page .toggle-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  color: #64748b;
+  transition: 0.3s;
+}
+
+.auth-page .toggle-btn.active {
+  background-color: #ffffff;
+  color: #0f3966;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* FORM FIELDS */
+.auth-page .auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.auth-page .auth-form div {
+  text-align: left;
+}
+
+.auth-page label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #334155;
+  font-size: 15px;
+}
+
+.auth-page input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+  background-color: #f8fafc;
+}
+
+.auth-page input:focus {
+  border-color: #0f3966;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(15, 57, 102, 0.1);
+}
+
+/* SUBMIT BUTTON */
+.auth-page .btn-section button {
+  width: 100%;
+  padding: 14px;
+  background-color: #0f3966;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.auth-page .btn-section button:hover {
+  background-color: #1a4b85;
+}
+
+/* LINKS */
+.auth-page .auth-link {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 15px;
+  color: #64748b;
+}
+
+.auth-page .auth-link a {
+  color: #0f3966;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.auth-page .auth-link a:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Responsive Grid for Form Fields */
+.auth-page .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 20px;
+}
+
+@media (max-width: 600px) {
+  .auth-page .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

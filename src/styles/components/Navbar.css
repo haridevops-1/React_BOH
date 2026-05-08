@@ -1,0 +1,76 @@
+.navbar {
+  background: #0f3966;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.navbar .logo h1 {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+}
+.navbar .logo a {
+  text-decoration: none;
+}
+.nav-inner {
+  max-width: 1350px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar-container {
+  padding: 0;
+}
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+.nav-links a {
+  font-size: 16px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  position: relative;
+  transition: all 0.3s ease;
+  padding: 5px 0;
+}
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background-color: #ffcc00;
+  transition: width 0.3s ease;
+}
+.nav-links a:hover::after {
+  width: 100%;
+}
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.nav-links.desktop {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.nav-links.mobile {
+  display: none;
+}
+.navbar .logo h1 {
+  font-size: 26px;
+}

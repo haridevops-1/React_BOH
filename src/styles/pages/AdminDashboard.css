@@ -1,0 +1,141 @@
+/* 👮 ADMIN DASHBOARD STYLES */
+
+.admin-dashboard-page {
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.admin-dashboard-page .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Admin Greeting Card */
+.admin-greeting-card {
+  background: white;
+  display: flex;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  overflow: hidden;
+  margin-bottom: 30px;
+  border: 1px solid #e2e8f0;
+}
+
+.admin-greeting-card .card-border-left {
+  width: 6px;
+  background: #0f3966;
+}
+
+.admin-greeting-card .card-content {
+  padding: 25px 35px;
+}
+
+.admin-greeting-card h3 {
+  color: #0f3966;
+  font-size: 24px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.admin-greeting-card p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* Admin Stats Grid */
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 45px;
+}
+
+.admin-stat-card {
+  background: white;
+  padding: 35px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  border: 1px solid #e2e8f0;
+  border-top: 5px solid transparent;
+  transition: transform 0.2s;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.admin-stat-card.pending { border-top-color: #f59e0b; } /* Orange */
+.admin-stat-card.success { border-top-color: #3b82f6; } /* Blue */
+.admin-stat-card.total { border-top-color: #0f3966; }   /* Dark Blue */
+
+.admin-stat-card h4 {
+  color: #64748b;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.admin-stat-card .stat-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0f3966;
+}
+
+/* Table Enhancements */
+.admin-dashboard-page .verification-section {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.admin-dashboard-page .view-photo-btn {
+  background: #f1f5f9;
+  color: #0f3966;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.admin-dashboard-page .view-photo-btn:hover {
+  background: #e2e8f0;
+  color: #0d2d50;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.admin-dashboard-page .approve-btn {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.admin-dashboard-page .reject-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.admin-dashboard-page .approve-btn:hover,
+.admin-dashboard-page .reject-btn:hover {
+  opacity: 0.9;
+}

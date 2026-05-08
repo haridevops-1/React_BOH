@@ -1,0 +1,199 @@
+/* 🏠 LANDING PAGE STYLES - Exact Screenshot Matching */
+
+.landing-page {
+  background-color: #f7f9fc;
+  padding-bottom: 100px;
+}
+
+/* HERO SECTION */
+.landing-page .top-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.landing-page .hero-banner {
+  position: relative;
+  height: 480px;
+  background-image: url('../../assets/front-view-box-being-prepared-with-food-donation.jpg');
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.landing-page .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.landing-page .hero-text {
+  position: relative;
+  color: #ffffff;
+  padding: 0 40px;
+}
+
+.landing-page .hero-text h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.landing-page .hero-text h1 span {
+  color: #ffcc00;
+}
+
+/* CONTAINER */
+.landing-page .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 🍱 CONTENT CARDS (WHY/HOW) */
+.landing-page .form-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  margin-bottom: 60px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.landing-page .form-card.reverse {
+  flex-direction: row-reverse;
+}
+
+.landing-page .card-image {
+  flex: 1;
+}
+
+.landing-page .card-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.landing-page .card-text {
+  flex: 1.2;
+}
+
+.landing-page .section-header h2 {
+  font-size: 32px;
+  color: #0f3966;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.landing-page .section-header p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.landing-page .header-line {
+  width: 50px;
+  height: 4px;
+  background-color: #ffcc00;
+  margin-bottom: 15px;
+}
+
+/* 📂 ACCORDION */
+.landing-page details {
+  background-color: #f8fafc;
+  border-radius: 12px;
+  padding: 15px 20px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 15px;
+}
+
+.landing-page summary {
+  font-weight: 700;
+  color: #0f3966;
+  cursor: pointer;
+  font-size: 16px;
+  outline: none;
+}
+
+/* 🤝 IMPACT SECTION (From Screenshot) */
+.landing-page .impact-section {
+  text-align: center;
+  padding: 60px 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.landing-page .impact-section h2 {
+  font-size: 28px;
+  color: #0f3966;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.landing-page .impact-section p {
+  font-size: 15px;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.landing-page .pill-cta {
+  background-color: #0f3966;
+  color: #ffffff;
+  padding: 14px 45px;
+  border-radius: 50px; /* Pill shape as in screenshot */
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.landing-page .pill-cta:hover {
+  background-color: #1a4b85;
+  transform: scale(1.05);
+}
+
+/* ✍️ FOUNDER STORY (From Screenshot) */
+.landing-page .founder-story-section {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.landing-page .founder-story-section h2 {
+  font-size: 28px;
+  color: #0f3966;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.landing-page .story-card-premium {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  border-left: 6px solid #ffcc00; /* Yellow indicator as in screenshot */
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: left; /* Text content is usually left-aligned in these cards */
+}
+
+.landing-page .story-card-premium p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #334155;
+  margin: 0;
+}

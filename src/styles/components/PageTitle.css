@@ -1,0 +1,21 @@
+.page-header {
+  margin-bottom: 30px;
+  text-align: left;
+}
+.page-header.centered {
+  text-align: center;
+}
+.page-header h3 {
+  font-size: 28px;
+  color: #0f3966;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+.page-header p {
+  font-size: 16px;
+  color: #64748b;
+  max-width: 600px;
+}
+.page-header.centered p {
+  margin: 0 auto;
+}

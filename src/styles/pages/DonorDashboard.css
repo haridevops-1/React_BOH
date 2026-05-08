@@ -1,0 +1,138 @@
+/* 🖐️ DONOR DASHBOARD STYLES */
+
+.donor-dashboard-page {
+  background-color: #f7f9fc;
+  min-height: 100vh;
+}
+
+.donor-dashboard-page .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.donor-dashboard-page .top-headings {
+  margin-bottom: 30px;
+}
+
+.donor-dashboard-page #welcomeHeading {
+  font-size: 28px;
+  color: #0f3966;
+  margin-bottom: 8px;
+}
+
+/* Onboarding (Blue Card) */
+.donor-dashboard-page .onboarding-card {
+  background: #0f3966;
+  color: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+}
+
+.donor-dashboard-page .steps-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.donor-dashboard-page .step-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.donor-dashboard-page .step-number {
+  background: #ffffff;
+  color: #0f3966;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* Stat Cards Grid */
+.donor-dashboard-page .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 1024px) {
+  .donor-dashboard-page .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .donor-dashboard-page .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Action Section (Create/My Donations) */
+.donor-dashboard-page .dashboard-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.donor-dashboard-page .bottom-field,
+.donor-dashboard-page .bottom-field-2 {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.donor-dashboard-page .action-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 25px;
+  background-color: #0f3966;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.donor-dashboard-page .action-btn.secondary {
+  background-color: #64748b;
+}
+
+/* Recent History */
+.donor-dashboard-page .my-donations {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+}
+
+.donor-dashboard-page .table-header h3 {
+  font-size: 20px;
+  color: #0f3966;
+  margin-bottom: 25px;
+}
+
+.table-action-btn {
+  background-color: #0f3966;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.table-action-btn:hover {
+  background-color: #1a4b85;
+}

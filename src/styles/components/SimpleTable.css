@@ -1,0 +1,74 @@
+/* 📋 TABLE STYLES - Normal look */
+
+.table-container {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-top: 20px;
+  border: 1px solid #e2e8f0;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.custom-table thead {
+  background: transparent;
+  color: #64748b;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.custom-table th {
+  padding: 12px 20px;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.custom-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+  color: #334155;
+  font-weight: 500;
+}
+
+.custom-table th {
+  padding: 16px 20px;
+  font-weight: 800;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #94a3b8;
+}
+
+.custom-table tr:last-child td {
+  border-bottom: none;
+}
+
+.custom-table tr:hover {
+  background-color: #fcfdfe;
+}
+
+.table-action-btn {
+  background-color: #0f3966;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 10px rgba(15, 57, 102, 0.1);
+}
+
+.table-action-btn:hover {
+  background-color: #1a4b85;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(15, 57, 102, 0.2);
+}

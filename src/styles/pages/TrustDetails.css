@@ -1,0 +1,120 @@
+/* 📋 REFINED TRUST DETAILS STYLES */
+
+.trust-donations-page, .trust-details-page {
+  background-color: #f7f9fc;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.trust-donations-page .container, .trust-details-page .container {
+  max-width: 1100px; /* Increased for better table width */
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.compact-header-refined {
+  margin-bottom: 40px;
+}
+
+.compact-header-refined h2 {
+  color: #0f3966;
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.compact-header-refined p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+/* 🟢 DONATION INFO CARD */
+.donation-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.donation-info-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.card-top {
+  padding: 20px 30px;
+  background-color: #ffffff;
+  border-bottom: 2px solid #0f3966;
+}
+
+.card-top h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #0f3966;
+  font-weight: 800;
+}
+
+.card-body {
+  padding: 25px 30px;
+  position: relative;
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+.info-row .label {
+  color: #1e293b;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.info-row .value {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Specific Pill alignment */
+.info-row .value .badge {
+  padding: 4px 12px;
+}
+
+/* 🟢 ACTION BUTTON */
+.card-actions-right {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 5px;
+}
+
+.view-decide-btn {
+  background-color: #0f3966;
+  color: white;
+  padding: 12px 35px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(15, 57, 102, 0.2);
+}
+
+.view-decide-btn:hover {
+  background-color: #1a4b85;
+  transform: translateY(-1px);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80px;
+  background: white;
+  border-radius: 15px;
+  color: #94a3b8;
+  border: 1px dashed #cbd5e1;
+}

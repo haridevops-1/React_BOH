@@ -1,0 +1,18 @@
+/* 🛡️ GLOBAL DASHBOARD GRID STYLES */
+
+.main-field-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 Columns as per screenshot */
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+/* Ensure dashboards use this grid */
+.donor-dashboard-page .main-field-grid,
+.trust-dashboard-page .main-field-grid,
+.admin-dashboard-page .main-field-grid {
+  display: grid;
+}
+
+/* Mobile responsive (but user said remove responsive, so I'll keep it simple 1-col if space is tight, though the task said REMOVE responsive) */
+/* Actually, user said NO responsive, so I'll stick to 4 columns as requested in the "proper" UI. */

@@ -1,0 +1,99 @@
+/* ⚖️ TRUST DECISION PAGE STYLES */
+
+.trust-decision-page {
+  background-color: #f7f9fc;
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+.trust-decision-page .container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding-top: 60px;
+}
+
+/* 💠 MAIN DETAIL CARD */
+.main-field {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eef0f2;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Rejection Section */
+.rejection-section {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #fff1f2;
+  border-radius: 12px;
+  border: 1px solid #fecaca;
+}
+
+.rejection-section label {
+  display: block;
+  font-weight: 700;
+  color: #991b1b;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.rejection-section textarea {
+  width: 100%;
+  height: 100px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #fca5a5;
+  outline: none;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* 🔘 BUTTONS GROUP */
+.buttons-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.trust-decision-page .accept-btn,
+.trust-decision-page .reject-btn,
+.trust-decision-page .cancel-btn {
+  padding: 14px 40px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.trust-decision-page .accept-btn {
+  background-color: #10b981;
+  color: white;
+}
+
+.trust-decision-page .accept-btn:hover {
+  background-color: #059669;
+}
+
+.trust-decision-page .reject-btn {
+  background-color: #ef4444;
+  color: white;
+}
+
+.trust-decision-page .reject-btn:hover {
+  background-color: #dc2626;
+}
+
+.trust-decision-page .cancel-btn {
+  background-color: #94a3b8;
+  color: white;
+}
+
+.trust-decision-page .cancel-btn:hover {
+  background-color: #64748b;
+}

@@ -1,0 +1,58 @@
+/* 📊 STAT CARD STYLES */
+
+.stat-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 180px;
+  text-align: left;
+  border-left: 8px solid #0f3966;
+  transition: 0.3s;
+}
+
+.stat-card h3 {
+  font-size: 11px;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.stat-card .stat-value {
+  font-size: 48px; /* Reduced from 60px */
+  font-weight: 700;
+  margin: 5px 0 15px 0;
+}
+
+.stat-card .view-link {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+  color: white;
+}
+
+/* Color Variants */
+.stat-card.pending { border-left-color: #f59e0b; }
+.stat-card.pending .stat-value { color: #f59e0b; }
+.stat-card.pending .view-link { background-color: #f59e0b; }
+
+.stat-card.success { border-left-color: #10b981; }
+.stat-card.success .stat-value { color: #10b981; }
+.stat-card.success .view-link { background-color: #10b981; }
+
+.stat-card.danger { border-left-color: #ef4444; }
+.stat-card.danger .stat-value { color: #ef4444; }
+.stat-card.danger .view-link { background-color: #ef4444; }
+
+.stat-card.total, .stat-card.primary { border-left-color: #0f3966; }
+.stat-card.total .stat-value, .stat-card.primary .stat-value { color: #0f3966; }
+.stat-card.total .view-link, .stat-card.primary .view-link { background-color: #0d3055; }

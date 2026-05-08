@@ -1,0 +1,116 @@
+.my-donations-page .breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  color: #64748b;
+  font-size: 14px;
+}
+.my-donations-page .breadcrumb a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #0f3966;
+  font-weight: 600;
+}
+.my-donations-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.my-donations-page .header-text h2 {
+  font-size: 32px;
+  color: #0f3966;
+  margin-bottom: 5px;
+}
+.my-donations-page .filter-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  padding: 10px 20px;
+  border-radius: 50px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  color: #64748b;
+}
+.my-donations-page .filter-group select {
+  border: none;
+  background: none;
+  font-weight: 600;
+  cursor: pointer;
+  color: #0f3966;
+  outline: none;
+}
+.my-donations-page .table-card {
+  background: #ffffff;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border: 1px solid #f1f5f9;
+}
+.my-donations-page .donation-table-main {
+  width: 100%;
+  border-collapse: collapse;
+}
+.my-donations-page .donation-table-main th {
+  background: #f8fafc;
+  padding: 20px;
+  text-align: left;
+  font-weight: 700;
+  color: #0f3966;
+  border-bottom: 2px solid #e2e8f0;
+}
+.my-donations-page .donation-table-main td {
+  padding: 25px 20px;
+  border-bottom: 1px solid #f1f5f9;
+}
+.my-donations-page .date-col {
+  color: #64748b;
+  font-size: 14px;
+}
+.my-donations-page .trust-info, .food-info {
+  display: flex;
+  flex-direction: column;
+}
+.my-donations-page .trust-info span {
+  font-size: 12px;
+  color: #94a3b8;
+}
+.my-donations-page .food-info strong {
+  margin-bottom: 5px;
+}
+.my-donations-page .icon-btn {
+  padding: 10px;
+  border-radius: 12px;
+  color: #64748b;
+  transition: 0.3s ease;
+}
+.my-donations-page .icon-btn:hover {
+  background: #f1f5f9;
+  color: #0f3966;
+}
+.my-donations-page .empty-state {
+  padding: 80px 0;
+  text-align: center;
+  color: #94a3b8;
+}
+.my-donations-page .empty-state p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.table-action-btn {
+  background-color: #0f3966;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.table-action-btn:hover {
+  background-color: #1a4b85;
+}

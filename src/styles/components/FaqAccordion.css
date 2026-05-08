@@ -1,0 +1,41 @@
+.accordion {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border: 1px solid #eef2f6;
+  overflow: hidden;
+}
+.accordion-item {
+  border-bottom: 1px solid #f1f5f9;
+}
+.accordion-item:last-child {
+  border-bottom: none;
+}
+.accordion-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 25px;
+  font-weight: 700;
+  font-size: 18px;
+  color: #0f3966;
+  text-align: left;
+}
+.accordion-header:hover {
+  background: #fcfdfe;
+}
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+.accordion-item.open .accordion-content {
+  max-height: 200px;
+}
+.accordion-content-inner {
+  padding: 0 25px 20px 25px;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
+}

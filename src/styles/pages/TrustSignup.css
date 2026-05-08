@@ -1,0 +1,108 @@
+/* 🏥 TRUST REGISTRATION PAGE STYLES */
+
+.trust-signup-page {
+  padding: 60px 20px;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+}
+
+.trust-signup-page .form-container {
+  width: 100%;
+  max-width: 750px; /* Slightly wider for grid */
+  background-color: #ffffff;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+}
+
+.trust-signup-page .top-headings {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.trust-signup-page .top-headings h3 {
+  color: #0f3966;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.trust-signup-page .top-headings p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* FORM GRID */
+.trust-signup-page .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.trust-signup-page .form-grid div {
+  display: flex;
+  flex-direction: column;
+}
+
+.trust-signup-page label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+.trust-signup-page input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.trust-signup-page input:focus {
+  border-color: #0f3966;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(15, 57, 102, 0.1);
+}
+
+/* BUTTONS */
+.trust-signup-page .buttons {
+  margin-top: 30px;
+}
+
+.trust-signup-page .buttons button {
+  width: 100%;
+  padding: 15px;
+  background-color: #0f3966;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.trust-signup-page .buttons button:hover {
+  background-color: #1a4b85;
+}
+
+.trust-signup-page .auth-links {
+  text-align: center;
+  margin-top: 25px;
+  color: #64748b;
+}
+
+.trust-signup-page .auth-links a {
+  color: #0f3966;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.trust-signup-page .auth-links a:hover {
+  text-decoration: underline;
+}

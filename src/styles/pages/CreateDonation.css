@@ -1,0 +1,139 @@
+/* 🥗 ENHANCED CREATE DONATION STYLES (MATCHES IMAGE) */
+
+.create-donation-page {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.create-donation-page .container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.donation-card-v2 {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.form-section {
+  margin-bottom: 35px;
+}
+
+.form-section h3 {
+  color: #0f3966;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+/* Row Layouts */
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.form-row-3 {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field-group.full-width {
+  margin-bottom: 25px;
+}
+
+.field-group label {
+  font-weight: 600;
+  color: #334155;
+  font-size: 15px;
+}
+
+.field-group input, 
+.field-group select,
+.field-group textarea {
+  padding: 14px 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 15px;
+  background-color: #f8fafc;
+  transition: all 0.2s;
+  color: #1e293b;
+}
+
+.field-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.field-group input:focus, 
+.field-group select:focus,
+.field-group textarea:focus {
+  border-color: #0f3966;
+  background-color: white;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(15, 57, 102, 0.05);
+}
+
+/* Footer Buttons */
+.form-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.cancel-btn {
+  background: white;
+  color: #64748b;
+  border: 1px solid #e2e8f0;
+  padding: 14px 40px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cancel-btn:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.donate-now-btn {
+  background: #0f3966;
+  color: white;
+  border: none;
+  padding: 14px 45px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.donate-now-btn:hover {
+  background: #0d2d50;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-row-2, .form-row-3 {
+    grid-template-columns: 1fr;
+  }
+}
