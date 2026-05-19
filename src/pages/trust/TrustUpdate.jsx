@@ -1,6 +1,6 @@
-import { useState, useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
-import '../../styles/pages/TrustUpdate.css';
+import { useState, useEffect } from "react";
+import { useParams, useNavigate } from "react-router-dom";
+import "../../styles/pages/TrustUpdate.css";
 
 function TrustUpdate() {
   const { id } = useParams();
@@ -18,10 +18,13 @@ function TrustUpdate() {
   // 2. Fetch Data (Reference from scripts/trust_update.js)
   const fetchDetails = async () => {
     try {
-      const token = localStorage.getItem('authToken');
-      const response = await fetch(`https://bridge-of-hope-backend-r53q.vercel.app/api/donor/donations/${id}`, {
-        headers: { 'Authorization': `Bearer ${token}` }
-      });
+      const token = localStorage.getItem("authToken");
+      const response = await fetch(
+        `https://bridge-of-hope-backend-r53q.vercel.app/api/donor/donations/${id}`,
+        {
+          headers: { Authorization: `Bearer ${token}` },
+        },
+      );
 
       if (response.ok) {
         const data = await response.json();
@@ -40,22 +43,25 @@ function TrustUpdate() {
 
   // 3. Status Logic (Reference from scripts/trust_update.js)
   const handleStatusUpdate = async (newStatus) => {
-    if (newStatus === 'completed') {
+    if (newStatus === "completed") {
       setShowPhotoSection(true);
       return;
     }
 
     setIsUpdating(true);
     try {
-      const token = localStorage.getItem('authToken');
-      const response = await fetch(`https://bridge-of-hope-backend-r53q.vercel.app/api/trust/donations/${id}/status`, {
-        method: 'PUT',
-        headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${token}`
+      const token = localStorage.getItem("authToken");
+      const response = await fetch(
+        `https://bridge-of-hope-backend-r53q.vercel.app/api/trust/donations/${id}/status`,
+        {
+          method: "PUT",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+          },
+          body: JSON.stringify({ status: newStatus }),
         },
-        body: JSON.stringify({ status: newStatus })
-      });
+      );
 
       if (response.ok) {
         alert("Status updated to: " + newStatus);
@@ -87,22 +93,25 @@ function TrustUpdate() {
 
     setIsUpdating(true);
     try {
-      const token = localStorage.getItem('authToken');
-      const response = await fetch(`https://bridge-of-hope-backend-r53q.vercel.app/api/trust/donations/${id}/status`, {
-        method: 'PUT',
-        headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${token}`
+      const token = localStorage.getItem("authToken");
+      const response = await fetch(
+        `https://bridge-of-hope-backend-r53q.vercel.app/api/trust/donations/${id}/status`,
+        {
+          method: "PUT",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+          },
+          body: JSON.stringify({
+            status: "completed",
+            completion_image: photoPreview,
+          }),
         },
-        body: JSON.stringify({
-          status: 'completed',
-          completion_image: photoPreview
-        })
-      });
+      );
 
       if (response.ok) {
         alert("Success! Donation marked as completed.");
-        navigate('/trust/dashboard');
+        navigate("/trust/dashboard");
       } else {
         alert("Error finalizing donation.");
       }
@@ -113,24 +122,47 @@ function TrustUpdate() {
     }
   };
 
-  if (loading) return <div style={{ padding: '100px', textAlign: 'center' }}>Loading Donation Details...</div>;
-  if (!donation) return <div style={{ padding: '100px', textAlign: 'center' }}>Donation not found.</div>;
+  if (loading)
+    return (
+      <div style={{ padding: "100px", textAlign: "center" }}>
+        Loading Donation Details...
+      </div>
+    );
+  if (!donation)
+    return (
+      <div style={{ padding: "100px", textAlign: "center" }}>
+        Donation not found.
+      </div>
+    );
 
-  const currentStatus = (donation.status || 'accepted').toLowerCase();
+  const currentStatus = (donation.status || "accepted").toLowerCase();
 
   return (
     <div className="trust-update-page-modern">
       <div className="container">
-
         {/* TOP CARD: Donation Details */}
         <div className="details-card-white">
           <div className="card-header">
             <h2>Update Donation</h2>
             <p>Review the donation details and update its status</p>
-            {['reached', 'picked', 'completed'].includes(currentStatus) && (
-              <div className="status-time-note" style={{ marginTop: '10px' }}>
-                <span style={{ color: '#64748b', fontWeight: '600', fontSize: '14px', background: '#e2e8f0', padding: '5px 12px', borderRadius: '6px' }}>
-                  Trust Reached location: {new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })}
+            {["reached", "picked", "completed"].includes(currentStatus) && (
+              <div className="status-time-note" style={{ marginTop: "10px" }}>
+                <span
+                  style={{
+                    color: "#64748b",
+                    fontWeight: "600",
+                    fontSize: "14px",
+                    background: "#e2e8f0",
+                    padding: "5px 12px",
+                    borderRadius: "6px",
+                  }}
+                >
+                  Trust Reached location:{" "}
+                  {new Date().toLocaleTimeString([], {
+                    hour: "2-digit",
+                    minute: "2-digit",
+                    second: "2-digit",
+                  })}
                 </span>
               </div>
             )}
@@ -139,23 +171,33 @@ function TrustUpdate() {
           <div className="details-grid-layout">
             <div className="detail-box">
               <span className="label-text">FOOD ITEM:</span>
-              <span className="value-text">{donation.food_name || "Food Item"}</span>
+              <span className="value-text">
+                {donation.food_name || "Food Item"}
+              </span>
             </div>
             <div className="detail-box">
               <span className="label-text">QUANTITY:</span>
-              <span className="value-text">{donation.approx_quantity || "N/A"}</span>
+              <span className="value-text">
+                {donation.approx_quantity || "N/A"}
+              </span>
             </div>
             <div className="detail-box">
               <span className="label-text">DONOR NAME:</span>
-              <span className="value-text">{donation.name || "Donor Name"}</span>
+              <span className="value-text">
+                {donation.name || "Donor Name"}
+              </span>
             </div>
             <div className="detail-box">
               <span className="label-text">CONTACT:</span>
-              <span className="value-text">{donation.mobile_number || "N/A"}</span>
+              <span className="value-text">
+                {donation.mobile_number || "N/A"}
+              </span>
             </div>
             <div className="detail-box full-span">
               <span className="label-text">PICKUP ADDRESS:</span>
-              <span className="value-text">{donation.address}, {donation.city}</span>
+              <span className="value-text">
+                {donation.address}, {donation.city}
+              </span>
             </div>
           </div>
         </div>
@@ -167,20 +209,32 @@ function TrustUpdate() {
           </div>
 
           <div className="status-flow-area">
-            {currentStatus === 'accepted' && (
-              <button className="hollow-action-btn" onClick={() => handleStatusUpdate('reached')} disabled={isUpdating}>
-                {isUpdating ? 'Updating...' : 'Reached Location'}
+            {currentStatus === "accepted" && (
+              <button
+                className="hollow-action-btn"
+                onClick={() => handleStatusUpdate("reached")}
+                disabled={isUpdating}
+              >
+                {isUpdating ? "Updating..." : "Reached Location"}
               </button>
             )}
 
-            {currentStatus === 'reached' && (
-              <button className="hollow-action-btn" onClick={() => handleStatusUpdate('picked')} disabled={isUpdating}>
-                {isUpdating ? 'Updating...' : 'Food Picked Up'}
+            {currentStatus === "reached" && (
+              <button
+                className="hollow-action-btn"
+                onClick={() => handleStatusUpdate("picked")}
+                disabled={isUpdating}
+              >
+                {isUpdating ? "Updating..." : "Food Picked Up"}
               </button>
             )}
 
-            {currentStatus === 'picked' && !showPhotoSection && (
-              <button className="hollow-action-btn" onClick={() => handleStatusUpdate('completed')} disabled={isUpdating}>
+            {currentStatus === "picked" && !showPhotoSection && (
+              <button
+                className="hollow-action-btn"
+                onClick={() => handleStatusUpdate("completed")}
+                disabled={isUpdating}
+              >
                 Mark as Completed
               </button>
             )}
@@ -188,24 +242,45 @@ function TrustUpdate() {
             {/* Photo Section (If triggered) */}
             {showPhotoSection && (
               <div className="photo-submission-area">
-                <p className="photo-instruction">Please upload a photo of the delivery to complete the process.</p>
+                <p className="photo-instruction">
+                  Please upload a photo of the delivery to complete the process.
+                </p>
                 <div className="upload-container">
-                  <input type="file" accept="image/*" id="proofInput" hidden onChange={handlePhotoChange} />
+                  <input
+                    type="file"
+                    accept="image/*"
+                    id="proofInput"
+                    hidden
+                    onChange={handlePhotoChange}
+                  />
                   <label htmlFor="proofInput" className="modern-upload-label">
-                    {photoPreview ? <img src={photoPreview} alt="Preview" /> : "📸 Tap to take/upload photo"}
+                    {photoPreview ? (
+                      <img src={photoPreview} alt="Preview" />
+                    ) : (
+                      "📸 Tap to take/upload photo"
+                    )}
                   </label>
                 </div>
-                <button className="finalize-btn-large" onClick={handleFinalSubmit} disabled={isUpdating}>
-                  {isUpdating ? 'Saving...' : 'Finalize Delivery'}
+                <button
+                  className="finalize-btn-large"
+                  onClick={handleFinalSubmit}
+                  disabled={isUpdating}
+                >
+                  {isUpdating ? "Saving..." : "Finalize Delivery"}
                 </button>
               </div>
             )}
 
-            {currentStatus === 'completed' && (
+            {currentStatus === "completed" && (
               <div className="success-completion-msg">
                 <span className="check-icon">✓</span>
                 <p>This donation has been successfully completed!</p>
-                <button className="back-btn-dash" onClick={() => navigate('/trust/dashboard')}>Back to Dashboard</button>
+                <button
+                  className="back-btn-dash"
+                  onClick={() => navigate("/trust/dashboard")}
+                >
+                  Back to Dashboard
+                </button>
               </div>
             )}
           </div>

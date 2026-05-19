@@ -12,7 +12,7 @@ import LandingPage from "../pages/public/LandingPage";
 import About from "../pages/public/About";
 import NotFound from "../pages/public/NotFound";
 
-// Auth Pages
+// Auth Pages 
 import Login from "../pages/auth/Login";
 import Signup from "../pages/auth/Signup";
 import TrustSignup from "../pages/auth/TrustSignup";
