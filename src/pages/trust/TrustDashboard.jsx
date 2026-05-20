@@ -52,7 +52,7 @@ function TrustDashboard() {
         setStats([
           { title: "INCOMING REQUESTS", value: pending.toString(), type: "pending", link: "/trust/donations", label: "View Incoming" },
           { title: "ACCEPTED DONATIONS", value: accepted.toString(), type: "success", link: "/trust/accepted", label: "View Accepted" },
-          { title: "REJECTED DONATIONS", value: rejected.toString(), type: "rejected", link: "/trust/rejected", label: "View Rejected" },
+          { title: "REJECTED DONATIONS", value: rejected.toString(), type: "danger", link: "/trust/rejected", label: "View Rejected" },
           { title: "COMPLETED", value: completed.toString(), type: "total", link: "/trust/completed", label: "View Completed" }
         ]);
 

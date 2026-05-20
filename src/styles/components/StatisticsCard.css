@@ -49,9 +49,9 @@
 .stat-card.success .stat-value { color: #10b981; }
 .stat-card.success .view-link { background-color: #10b981; }
 
-.stat-card.danger { border-left-color: #ef4444; }
-.stat-card.danger .stat-value { color: #ef4444; }
-.stat-card.danger .view-link { background-color: #ef4444; }
+.stat-card.danger, .stat-card.rejected { border-left-color: #ef4444; }
+.stat-card.danger .stat-value, .stat-card.rejected .stat-value { color: #ef4444; }
+.stat-card.danger .view-link, .stat-card.rejected .view-link { background-color: #ef4444; }
 
 .stat-card.total, .stat-card.primary { border-left-color: #0f3966; }
 .stat-card.total .stat-value, .stat-card.primary .stat-value { color: #0f3966; }
